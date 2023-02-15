@@ -40,36 +40,28 @@ main {
 }
 
 #label-rate {
-  font-weight: bold;
   margin-bottom: 10px;
   display: block;
   max-width: 200px;
 }
 
-input[type="radio"] {
+
+.radio-buttons {
   margin-right: 10px;
-  display: inline-block;
   vertical-align: middle;
-}
-
-input[type="radio"]:hover {
   cursor: pointer;
+  align-items: center;
 }
 
-input[type="radio"]:checked + label {
-  font-weight: bold;
-} 
 .rating {
   display: flex;
   align-items: center;
 }
-.radio-buttons {
-  display: flex;
-  align-items: center;
-}
+
 .radio-buttons label {
   margin-left: 10px;
 }
+
 .textarea {
   font-size: 1.2rem;
   margin-bottom: 10px;
@@ -77,23 +69,12 @@ input[type="radio"]:checked + label {
   height: 40px;
   border-radius: 4px;
 }
+
 #submit-btn {
   background-color: gray;
-color: white;
-padding: 10px 20px
+  color: white;
+  padding: 10px 20px;
 }
-input[type="radio"] {
-margin-right: 10px;
-display: flex
-}
-
-input[type="radio"]:hover {
-cursor: pointer;
-}
-
-input[type="radio"]:checked + label {
-font-weight: bold;
-} 
 
 .footer {
   background-color: rgb(50, 167, 145);
