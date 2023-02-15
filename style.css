@@ -1,17 +1,32 @@
 body {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
 }
 
 header {
-    display: flex;
-    background-color: rgb(50, 167, 145);
-    align-items: center;
-    justify-content: space-between;
+  display: flex;
+  background-color: rgb(50, 167, 145);
+  align-items: center;
+  justify-content: space-between;
 }
-   
+
 .trybewarts-login {
-    display: flex;
-    gap: 4px;
-    height: 30px;
-} 
+  display: flex;
+  gap: 4px;
+  height: 30px;
+}
+
+main {
+  display: flex;
+}
+
+#evaluation-form {
+  display: flex;
+  width: 675px;
+  flex-direction: column;
+}
+
+#trybewarts-forms-logo {
+  height: 500px;
+}
