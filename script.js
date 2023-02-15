@@ -20,7 +20,7 @@ button.addEventListener('click', (event) => {
 });
 
 // Função para habilitar o botão quando marcar a caixa
-agreement.onchange = function() {
+agreement.onchange = function () {
   if (agreement.checked) {
     submitBtn.disabled = false;
   } else {
