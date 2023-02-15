@@ -47,9 +47,38 @@
             <input type="checkbox" class="subject" value="SQL">SQL
             <input type="checkbox" class="subject" value="Python">Python
         </div>
+
+        <div class="rating">
+            <label for="rate" id="label-rate">Como você avalia a Trybewarts?</label>
+            <div class="radio-buttons"></div>
+             <input type="radio" name="rate" value="1">1
+             <input type="radio" name="rate" value="2">2
+             <input type="radio" name="rate" value="3">3
+             <input type="radio" name="rate" value="4">4
+             <input type="radio" name="rate" value="5">5
+             <input type="radio" name="rate" value="6">6
+             <input type="radio" name="rate" value="7">7
+             <input type="radio" name="rate" value="8">8
+             <input type="radio" name="rate" value="9">9
+             <input type="radio" name="rate" value="9">9
+             <input type="radio" name="rate" value="10">10 
+        </div>
+        </div> 
+         
+             <label class="textarea">Deixe seu comentário:</label>
+             <textarea maxlength="500"></textarea>
+             
+             <label id="label-infos">Você concorda com o uso das informações acima?</label>
+             <input type="checkbox" id="agreement">
+         
+
+             <button disabled type="submit" id="submit-btn">Enviar</button>
     </form>
         <img id="trybewarts-forms-logo" src="/images/trybewarts-colored.svg" alt="">
     </main>
+
+        <footer class="footer">Direitos reservados à Trybewarts©.</footer>
+
     <script src="script.js"></script>
 </body>
 </html>
