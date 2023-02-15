@@ -30,3 +30,11 @@ main {
 #trybewarts-forms-logo {
   height: 500px;
 }
+
+#nomes-lado {
+  flex-grow: 1;
+}
+
+#flex-emailc {
+  display: flex;
+}

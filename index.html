@@ -18,10 +18,25 @@
         </form>
     </header>
     <main>
-        <form id="evaluation-form" action="">
+        <form id="evaluation-form" action="formulario">
+            <div id="nomes-lado">
             <input id="input-name" type="text" placeholder="Nome">
             <input id="input-lastname" type="text" placeholder="Sobrenome">
+            </div>
+            <div id="flex-emailc">
             <input id="input-email" type="text" placeholder="Email">
+            <select  id="house">
+                <option id="gitnoria-house" value="Gitnória">Gitnória</option>
+                <option id="reactpuff-house" value="Reactpuff">Reactpuff</option>
+                <option id="corvinode-house" value="Corvinode">Corvinode</option>
+                <option id="pytherina-house" value="Pytherina">Pytherina</option>
+            </select>
+            </div>
+            <div class="radio"> <label id="label-family">Qual sua família?</label><br>
+            <input value="Frontend" type="radio" name="family">Famíia Frontend<br>
+            <input value="Backend" type="radio" name="family">Família Backend<br>
+            <input value="FullStack" type="radio" name="family">Família FullStack<br>
+            </div>
         </form>
         <img id="trybewarts-forms-logo" src="/images/trybewarts-colored.svg" alt="">
     </main>
