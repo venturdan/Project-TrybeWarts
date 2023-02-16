@@ -12,7 +12,7 @@
     <header class="header">
         <img class="trybewarts-header-logo" src="/images/trybewarts-header-logo.svg" alt="Logo tryber">
         <h1 id="trybewarts-header-title" >Trybewarts</h1>
-        <form class="trybewarts-login form-label" action="">
+        <form class="trybewarts-login" action="">
             <input class="form-control" type="email" name="email" id="email" placeholder="Email">
             <input class="form-control" type="password" name="password" id="password" placeholder="Senha">
             <button id="button-submit" type="submit">Entrar</button>
@@ -20,7 +20,7 @@
     </header>
     <main>
         <form id="evaluation-form" action="formulario">
-            <h1>Formulário de avaliação</h1>
+            <h1 id="form-title">Formulário de avaliação</h1>
             <div id="nomes-lado">
                 <input class="form-control" id="input-name" type="text" placeholder="Nome">
                 <input class="form-control" id="input-lastname" type="text" placeholder="Sobrenome">
@@ -38,19 +38,23 @@
             </div>
             <section class="radio-checkbox">
                 <div class="radio">
-                    <label id="label-family">Qual sua família?</label>
-                    Famíia Frontend<input value="Frontend" type="radio" name="family">
-                    Família Backend<input value="Backend" type="radio" name="family">
-                    Família FullStack<input value="FullStack" type="radio" name="family">
+                    <section id="family">
+                        <label id="label-family">Qual sua família?</label>
+                        <label for=""><input value="Frontend" type="radio" name="family">Famíia Frontend</label>
+                        <label for=""><input value="Backend" type="radio" name="family">Família Backend</label>
+                        <label for=""><input value="FullStack" type="radio" name="family">Família FullStack</label>
+                    </section>
                 </div>
                 <div class="checkbox">
                     <label id="label-content">Qual conteúdo você está com mais vontade de aprender?</label>
-                    <label for=""><input type="checkbox" class="subject" value="HoFs">HoFs</label>
-                    <label for=""><input type="checkbox" class="subject" value="Jest">Jest</label>
-                    <label for=""><input type="checkbox" class="subject" value="Promises">Promises</label>
-                    <label for=""><input type="checkbox" class="subject" value="React">React</label>
-                    <label for=""><input type="checkbox" class="subject" value="SQL">SQL</label>
-                    <label for=""><input type="checkbox" class="subject" value="Python">Python</label>
+                    <section id="skills">
+                        <label for=""><input type="checkbox" class="subject" value="HoFs">HoFs</label>
+                        <label for=""><input type="checkbox" class="subject" value="Jest">Jest</label>
+                        <label for=""><input type="checkbox" class="subject" value="Promises">Promises</label>
+                        <label for=""><input type="checkbox" class="subject" value="React">React</label>
+                        <label for=""><input type="checkbox" class="subject" value="SQL">SQL</label>
+                        <label for=""><input type="checkbox" class="subject" value="Python">Python</label>
+                    </section>
                 </div>
             </section>
 
@@ -69,13 +73,11 @@
              <input type="radio" name="rate" value="9">9
              <input type="radio" name="rate" value="10">10 
         </div>
-        </div> 
          
              <label class="textarea">Deixe seu comentário:</label>
              <textarea maxlength="500"></textarea>
              
-             <label id="label-infos">Você concorda com o uso das informações acima?</label>
-             <input type="checkbox" id="agreement">
+             <label id="label-infos">Você concorda com o uso das informações acima? <input type="checkbox" id="agreement"></label>
          
 
              <button disabled type="submit" id="submit-btn">Enviar</button>

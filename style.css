@@ -1,3 +1,9 @@
+@font-face {
+  font-family: hp;
+  src: url('/fonts/HARRYP__.TTF');
+  font-style: normal;
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -14,6 +20,8 @@ header {
 
 #trybewarts-header-title {
   color: white;
+  font-family: hp, times, serif;
+  font-size: 4em;
 }
 
 #button-submit , #email , #password {
@@ -47,6 +55,12 @@ main {
   justify-content: space-evenly;
 }
 
+#form-title {
+  font-family: hp, times, serif;
+  text-align: center;
+  margin-top: 20px;
+}
+
 #evaluation-form {
   display: flex;
   width: 675px;
@@ -68,6 +82,10 @@ main {
   margin-bottom: 30px;
 }
 
+#input-email {
+  margin-bottom: 20px;
+}
+
 #houses {
   display: flex;
   flex-direction: row;
@@ -78,11 +96,33 @@ main {
 .radio-checkbox {
   display: flex;
   justify-content: space-between;
+  line-height: 2em;
+  border-bottom: 1px solid black;
+  margin-bottom: 30px;
+}
+
+#family {
+  display: flex;
+  flex-direction: column;
+}
+
+#label-content {
+  width: 340px;
 }
 
 .checkbox {
   display: flex;
   flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#skills {
+  display: flex;
+  flex-wrap: wrap;
+  width: 200px;
+  justify-content: space-between;
 }
 
 .radio {
@@ -107,6 +147,8 @@ main {
 .rating {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
 }
 
 .radio-buttons label {
@@ -114,17 +156,22 @@ main {
 }
 
 .textarea {
-  font-size: 1.2rem;
   margin-bottom: 10px;
-  width: 15%;
-  height: 40px;
-  border-radius: 4px;
+  width: 675px;
+}
+
+#label-infos {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
 }
 
 #submit-btn {
-  background-color: gray;
   color: white;
   padding: 10px 20px;
+  background-color: indigo;
+  border-radius: 10px;
+  border-style: none;
 }
 
 .footer {
