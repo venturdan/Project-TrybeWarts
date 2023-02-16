@@ -1,14 +1,39 @@
 body {
   margin: 0;
   padding: 0;
-  height: 100vh;
+  min-height: 100vh;
+  box-sizing: border-box;
 }
 
 header {
   display: flex;
   background-color: rgb(50, 167, 145);
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
+}
+
+#trybewarts-header-title {
+  color: white;
+}
+
+#button-submit , #email , #password {
+  border-radius: 10px;
+  border-style: none;
+  margin: 0px 10px;
+}
+
+#button-submit {
+  width: 100px;
+  background-color: indigo;
+  color: white;
+}
+
+#button-submit :hover {
+  color: green;
+}
+
+.trybewarts-header-logo{
+  width: 100px;
 }
 
 .trybewarts-login {
@@ -19,6 +44,7 @@ header {
 
 main {
   display: flex;
+  justify-content: space-evenly;
 }
 
 #evaluation-form {
@@ -33,10 +59,28 @@ main {
 
 #nomes-lado {
   flex-grow: 1;
+  display: flex;
 }
 
 #flex-emailc {
   display: flex;
+  border-bottom: 1px solid black;
+  margin-bottom: 30px;
+}
+
+.radio-checkbox {
+  display: flex;
+  justify-content: space-between;
+}
+
+.checkbox {
+  display: flex;
+  flex-direction: column;
+}
+
+.radio {
+  display: flex;
+  flex-direction: column;
 }
 
 #label-rate {
