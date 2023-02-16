@@ -19,7 +19,7 @@ header {
 #button-submit , #email , #password {
   border-radius: 10px;
   border-style: none;
-  margin: 0px 10px;
+  margin: 0 10px;
 }
 
 #button-submit {
@@ -32,7 +32,7 @@ header {
   color: green;
 }
 
-.trybewarts-header-logo{
+.trybewarts-header-logo {
   width: 100px;
 }
 
@@ -66,6 +66,13 @@ main {
   display: flex;
   border-bottom: 1px solid black;
   margin-bottom: 30px;
+}
+
+#houses {
+  display: flex;
+  flex-direction: row;
+  width: 700px;
+  align-items: baseline;
 }
 
 .radio-checkbox {
