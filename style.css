@@ -69,6 +69,8 @@ main {
 
 #trybewarts-forms-logo {
   height: 500px;
+  display: flex;
+  align-self: center;
 }
 
 #nomes-lado {
@@ -166,12 +168,14 @@ main {
   margin: 10px;
 }
 
+
 #submit-btn {
   color: white;
   padding: 10px 20px;
   background-color: indigo;
   border-radius: 10px;
   border-style: none;
+  width: 675px;
 }
 
 .footer {
@@ -180,4 +184,5 @@ main {
   text-align: center;
   font-size: 15px;
   color: white;
+  margin-top: 63px;
 }

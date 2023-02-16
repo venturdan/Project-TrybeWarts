@@ -5,6 +5,9 @@ const email = document.querySelector('#email');
 const password = document.querySelector('#password');
 const submitBtn = document.querySelector('#submit-btn');
 const agreement = document.querySelector('#agreement');
+const textArea = document.querySelector('#textarea');
+const counter = document.querySelector('#counter');
+const maxLength = 500;
 
 // função para aparecer o alerta
 button.addEventListener('click', (event) => {
@@ -27,3 +30,17 @@ agreement.onchange = function () {
     submitBtn.disabled = true;
   }
 };
+
+// Função para contador de caracteres
+
+function characterCounter() {
+  const line = textArea.value.length;
+  const chars = maxLength - line;
+  counter.textContent = chars;
+}
+
+characterCounter();
+
+textArea.addEventListener('input', () => {
+  characterCounter();
+});
