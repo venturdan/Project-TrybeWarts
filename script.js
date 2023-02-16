@@ -1,4 +1,4 @@
-// Seletores
+// Seletoress
 
 const button = document.querySelector('#button-submit');
 const email = document.querySelector('#email');
